@@ -49,4 +49,110 @@
       if (window.innerWidth > 760) closeMenu();
     });
   }
+
+  // Diagnostic readiness check
+  const diagnosticForm = qs('#diagnostic-form');
+  const summaryEl = qs('#recommendation-summary');
+  const tagsEl = qs('#recommendation-tags');
+  const diagnosticCta = qs('#diagnostic-cta');
+  const messageField = qs('#message');
+
+  const recommendations = {
+    it: {
+      tag: 'IT Foundation',
+      text: 'stabilize and secure your IT foundation'
+    },
+    data: {
+      tag: 'BI Clarity',
+      text: 'unify fragmented data into a reliable source of truth'
+    },
+    reporting: {
+      tag: 'Reporting',
+      text: 'streamline reporting with clear metrics and dashboards'
+    },
+    ai: {
+      tag: 'Applied AI',
+      text: 'identify practical, high-ROI AI opportunities with guardrails'
+    }
+  };
+
+  const defaultSummary = 'Select any challenges on the left to get a tailored recommendation. We\'ll help you prioritize the highest-impact next step.';
+
+  const getSelectedChallenges = () => {
+    if (!diagnosticForm) return [];
+    return qsa('input[name="challenge"]:checked', diagnosticForm).map((input) => ({
+      value: input.value,
+      label: input.dataset.label || input.value
+    }));
+  };
+
+  const buildSummary = (selected) => {
+    if (!selected.length) return defaultSummary;
+
+    const actions = selected
+      .map((item) => recommendations[item.value]?.text)
+      .filter(Boolean);
+
+    if (actions.length === 1) {
+      return `A strong starting point is to ${actions[0]}. We can align on priorities in an Audit & Align session and define a practical roadmap for mutual growth.`;
+    }
+
+    const last = actions[actions.length - 1];
+    const leading = actions.slice(0, -1).join(', ');
+    return `Based on your selections, we recommend a phased plan to ${leading}, and ${last}. We'll help you sequence the work for quick wins and long-term capability.`;
+  };
+
+  const renderTags = (selected) => {
+    if (!tagsEl) return;
+    tagsEl.innerHTML = '';
+    selected.forEach((item) => {
+      const rec = recommendations[item.value];
+      if (!rec) return;
+      const tag = document.createElement('span');
+      tag.className = 'tag';
+      tag.textContent = rec.tag;
+      tagsEl.appendChild(tag);
+    });
+  };
+
+  const updateDiagnostic = () => {
+    const selected = getSelectedChallenges();
+    if (summaryEl) summaryEl.textContent = buildSummary(selected);
+    renderTags(selected);
+  };
+
+  const prefillPriorities = () => {
+    if (!messageField) return;
+    const selected = getSelectedChallenges();
+    if (!selected.length) return;
+
+    const labels = selected.map((item) => item.label);
+    const prefix = `I'd like to discuss these priorities: ${labels.join(', ')}.`;
+    const current = messageField.value.trim();
+    const alreadyIncluded = labels.every((label) => current.includes(label));
+
+    if (!current) {
+      messageField.value = `${prefix}\n\n`;
+    } else if (!alreadyIncluded) {
+      messageField.value = `${prefix}\n\n${current}`;
+    }
+
+    setFieldError('message', '');
+    messageField.focus();
+  };
+
+  if (diagnosticForm) {
+    diagnosticForm.addEventListener('change', (event) => {
+      if (event.target instanceof HTMLInputElement && event.target.name === 'challenge') {
+        updateDiagnostic();
+      }
+    });
+    updateDiagnostic();
+  }
+
+  if (diagnosticCta) {
+    diagnosticCta.addEventListener('click', () => {
+      prefillPriorities();
+    });
+  }
 })();

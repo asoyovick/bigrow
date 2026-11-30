@@ -164,6 +164,62 @@
       </div>
     </section>
 
+    <section class="section" id="diagnostic" aria-labelledby="diagnostic-title">
+      <div class="container diagnostic-grid">
+        <div class="diagnostic-copy">
+          <p class="eyebrow">Quick Readiness Check</p>
+          <h2 id="diagnostic-title">Where can BiGrow help you grow?</h2>
+          <p class="section-lead">Select the challenges you're facing. We'll suggest a practical starting point and carry your priorities into the conversation.</p>
+
+          <form class="diagnostic-form" id="diagnostic-form">
+            <fieldset class="check-group">
+              <legend class="sr-only">Select your current challenges</legend>
+              <label class="check-item">
+                <input type="checkbox" name="challenge" value="it" data-label="Legacy/fragile IT setup">
+                <span class="check-control" aria-hidden="true"></span>
+                <span class="check-text">
+                  <span class="check-title">Legacy/fragile IT setup</span>
+                  <span class="check-desc">Systems are hard to maintain, insecure, or not scaling well.</span>
+                </span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" name="challenge" value="data" data-label="Fragmented data/spreadsheets">
+                <span class="check-control" aria-hidden="true"></span>
+                <span class="check-text">
+                  <span class="check-title">Fragmented data/spreadsheets</span>
+                  <span class="check-desc">Data lives in silos, making it hard to get a reliable view.</span>
+                </span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" name="challenge" value="reporting" data-label="Slow or manual reporting">
+                <span class="check-control" aria-hidden="true"></span>
+                <span class="check-text">
+                  <span class="check-title">Slow or manual reporting</span>
+                  <span class="check-desc">Reports take too long to build and arrive after decisions are needed.</span>
+                </span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" name="challenge" value="ai" data-label="Unclear AI ROI/readiness">
+                <span class="check-control" aria-hidden="true"></span>
+                <span class="check-text">
+                  <span class="check-title">Unclear AI ROI/readiness</span>
+                  <span class="check-desc">You're curious about AI but unsure where it adds real value safely.</span>
+                </span>
+              </label>
+            </fieldset>
+          </form>
+        </div>
+
+        <aside class="recommendation" aria-labelledby="recommendation-title">
+          <p class="recommendation-label">Recommended starting point</p>
+          <h3 id="recommendation-title">Let's map your growth path</h3>
+          <p class="recommendation-summary" id="recommendation-summary" aria-live="polite">Select any challenges on the left to get a tailored recommendation. We'll help you prioritize the highest-impact next step.</p>
+          <div class="recommendation-tags" id="recommendation-tags" aria-live="polite"></div>
+          <a class="btn btn-primary recommendation-cta" href="#contact" id="diagnostic-cta">Discuss these priorities</a>
+        </aside>
+      </div>
+    </section>
+
   </main>
 
   <script src="app.js"></script>
