@@ -155,4 +155,84 @@
       prefillPriorities();
     });
   }
+
+  // Contact form validation
+  const contactForm = qs('#contact-form');
+  const formStatus = qs('#form-status');
+
+  const validators = {
+    name: (value) => (value.trim() ? '' : 'Please enter your name.'),
+    email: (value) => {
+      if (!value.trim()) return 'Please enter your work email.';
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      return emailPattern.test(value.trim()) ? '' : 'Please enter a valid email address.';
+    },
+    company: (value) => (value.trim() ? '' : 'Please enter your company name.'),
+    message: (value) => (value.trim() ? '' : 'Please tell us how we can help.')
+  };
+
+  const setFieldError = (field, message) => {
+    const input = qs(`#${field}`);
+    const error = qs(`#${field}-error`);
+    if (input) input.setAttribute('aria-invalid', message ? 'true' : 'false');
+    if (error) error.textContent = message;
+  };
+
+  const validateForm = (form) => {
+    let isValid = true;
+    let firstInvalid = null;
+
+    Object.keys(validators).forEach((field) => {
+      const input = form.elements.namedItem(field);
+      const value = input instanceof HTMLInputElement || input instanceof HTMLTextAreaElement ? input.value : '';
+      const message = validators[field](value);
+      setFieldError(field, message);
+      if (message) {
+        isValid = false;
+        if (!firstInvalid && input instanceof HTMLElement) firstInvalid = input;
+      }
+    });
+
+    return { isValid, firstInvalid };
+  };
+
+  if (contactForm) {
+    qsa('input, textarea', contactForm).forEach((input) => {
+      input.addEventListener('input', () => {
+        const field = input.id;
+        if (!validators[field]) return;
+        const message = validators[field](input.value);
+        setFieldError(field, message);
+        if (formStatus && formStatus.textContent) {
+          formStatus.textContent = '';
+          formStatus.className = 'form-status';
+        }
+      });
+    });
+
+    contactForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (formStatus) {
+        formStatus.textContent = '';
+        formStatus.className = 'form-status';
+      }
+
+      const { isValid, firstInvalid } = validateForm(contactForm);
+      if (!isValid) {
+        if (formStatus) {
+          formStatus.textContent = 'Please correct the highlighted fields and try again.';
+          formStatus.classList.add('is-error');
+        }
+        if (firstInvalid) firstInvalid.focus();
+        return;
+      }
+
+      contactForm.reset();
+      Object.keys(validators).forEach((field) => setFieldError(field, ''));
+      if (formStatus) {
+        formStatus.textContent = 'Thanks for reaching out! Your inquiry is ready for our team—we\'ll follow up soon to plan your next step. Grow with us.';
+        formStatus.classList.add('is-success');
+      }
+    });
+  }
 })();

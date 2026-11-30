@@ -220,7 +220,72 @@
       </div>
     </section>
 
+    <section class="section section-dark" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">Discovery Call</p>
+          <h2 id="contact-title">Ready to grow with us?</h2>
+          <p class="contact-lead">Tell us where you are today and what you want to achieve. We'll follow up with a practical next step—no pressure, no jargon-heavy sales pitch.</p>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <span class="detail-label">What to expect</span>
+              <p>A focused conversation about your goals, current challenges, and opportunities for mutual growth.</p>
+            </div>
+            <div class="contact-detail">
+              <span class="detail-label">Our promise</span>
+              <p>Clear recommendations, honest scope, and knowledge transfer built into every engagement.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error" placeholder="Your name">
+              <p class="field-error" id="name-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="email">Work Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error" placeholder="you@company.com">
+              <p class="field-error" id="email-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="company">Company</label>
+              <input type="text" id="company" name="company" autocomplete="organization" required aria-describedby="company-error" placeholder="Your company">
+              <p class="field-error" id="company-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="message">How can we help?</label>
+              <textarea id="message" name="message" rows="5" required aria-describedby="message-error" placeholder="Tell us about your goals, challenges, or the outcome you're looking for..."></textarea>
+              <p class="field-error" id="message-error" aria-live="polite"></p>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">Send Inquiry</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="BiGrow home">
+          <img src="bigrow-logo.svg" alt="" class="brand-mark" width="36" height="36">
+          <span class="brand-text">
+            <span class="brand-name">BiGrow</span>
+            <span class="brand-tagline">Grow with us.</span>
+          </span>
+        </a>
+        <p class="footer-copy">IT, Business Intelligence, and practical AI—built for mutual growth.</p>
+      </div>
+      <div class="footer-meta">
+        <a href="#contact" class="footer-link">Book a Discovery Call</a>
+        <p class="footer-small">&copy; 2026 BiGrow. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
 
   <script src="app.js"></script>
 </body>
