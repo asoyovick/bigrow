@@ -232,10 +232,6 @@
   display: flex;
   flex-direction: column;
 }
-.section--surface .service-card,
-#services .service-card {
-  background: var(--bg-surface);
-}
 #services .service-card { background: var(--bg-surface-2); }
 .service-card:hover { border-color: rgba(107, 139, 142, 0.35); }
 .service-icon {
