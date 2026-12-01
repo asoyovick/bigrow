@@ -3,290 +3,488 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="BiGrow helps organizations grow with reliable IT foundations, clear business intelligence, and practical AI adoption. Grow with us.">
-  <title>BiGrow | Grow with us.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Devoq - AI and data consulting helping businesses transform data into actionable intelligence and build intelligent solutions.">
+  <title>Devoq | AI &amp; Data Consulting</title>
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <header class="site-header" id="top">
-    <nav class="nav container" aria-label="Primary navigation">
-      <a class="brand" href="#top" aria-label="BiGrow home">
-        <img src="bigrow-logo.svg" alt="" class="brand-mark" width="40" height="40">
-        <span class="brand-text">
-          <span class="brand-name">BiGrow</span>
-          <span class="brand-tagline">Grow with us.</span>
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#hero" aria-label="Devoq home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="10" height="10" rx="2" stroke="#6B8B8E" stroke-width="1.8"/>
+            <rect x="16" y="2" width="10" height="10" rx="2" stroke="#6B8B8E" stroke-width="1.8" opacity="0.55"/>
+            <rect x="2" y="16" width="10" height="10" rx="2" stroke="#6B8B8E" stroke-width="1.8" opacity="0.55"/>
+            <rect x="16" y="16" width="10" height="10" rx="2" fill="#346260" stroke="#6B8B8E" stroke-width="1.2"/>
+          </svg>
         </span>
+        <span class="brand-name">Devoq</span>
       </a>
 
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation menu">
-        <span></span><span></span><span></span>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
       </button>
 
-      <div class="nav-menu" id="nav-menu">
-        <ul class="nav-links">
-          <li><a href="#services">Services</a></li>
-          <li><a href="#process">Process</a></li>
-          <li><a href="#diagnostic">Diagnostic</a></li>
-          <li><a href="#contact">Contact</a></li>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#industries" class="nav-link">Industries</a></li>
+          <li><a href="#insights" class="nav-link">Insights</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
-        <a class="btn btn-primary nav-cta" href="#contact">Book a Call</a>
-      </div>
-    </nav>
+        <a href="#contact" class="btn btn-primary nav-action">Let’s Talk</a>
+      </nav>
+    </div>
   </header>
 
-  <main id="main-content">
-    <section class="hero" aria-labelledby="hero-title">
+  <main>
+    <!-- Hero -->
+    <section class="hero section" id="hero">
       <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">IT · Business Intelligence · Applied AI</p>
-          <h1 id="hero-title">Build clarity. Grow capability. <span class="accent">Grow with us.</span></h1>
-          <p class="hero-lead">BiGrow helps organizations strengthen IT infrastructure, turn scattered data into business intelligence, and adopt practical AI with confidence. We work alongside your team for mutual growth—not just one-off delivery.</p>
+        <div class="hero-content">
+          <p class="eyebrow">AI &amp; Data Consulting</p>
+          <h1 class="hero-title">Transform data into <span class="text-accent">actionable intelligence.</span></h1>
+          <p class="hero-desc">We help businesses harness AI and data to make better decisions, streamline operations, and build intelligent solutions that drive measurable growth.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#contact">Book a Discovery Call</a>
-            <a class="btn btn-secondary" href="#services">Explore Services</a>
+            <a href="#contact" class="btn btn-primary">Start a Project</a>
+            <a href="#services" class="btn btn-secondary">Explore Services</a>
           </div>
-          <ul class="hero-points" aria-label="Key outcomes">
-            <li><span class="point-dot" aria-hidden="true"></span>Reliable systems foundation</li>
-            <li><span class="point-dot" aria-hidden="true"></span>Decision-ready insights</li>
-            <li><span class="point-dot" aria-hidden="true"></span>Practical, human-centered AI</li>
-          </ul>
+          <div class="hero-proof">
+            <div class="proof-item">
+              <span class="proof-value">150+</span>
+              <span class="proof-label">Projects delivered</span>
+            </div>
+            <div class="proof-divider" aria-hidden="true"></div>
+            <div class="proof-item">
+              <span class="proof-value">98%</span>
+              <span class="proof-label">Client satisfaction</span>
+            </div>
+            <div class="proof-divider" aria-hidden="true"></div>
+            <div class="proof-item">
+              <span class="proof-value">10+</span>
+              <span class="proof-label">Years expertise</span>
+            </div>
+          </div>
         </div>
-
         <div class="hero-visual" aria-hidden="true">
-          <div class="visual-card">
-            <div class="visual-top">
-              <img src="bigrow-logo.svg" alt="" width="72" height="72" class="visual-logo">
-              <div>
-                <p class="visual-brand">BiGrow</p>
-                <p class="visual-tagline">Grow with us.</p>
-              </div>
+          <div class="visual-panel">
+            <div class="visual-header">
+              <span class="visual-title">Data Intelligence Overview</span>
+              <span class="visual-status"><span class="status-dot"></span>Live</span>
+            </div>
+            <div class="visual-chart">
+              <svg viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg" class="chart-svg">
+                <defs>
+                  <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#6B8B8E" stop-opacity="0.28"/>
+                    <stop offset="100%" stop-color="#6B8B8E" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <g stroke="#546B6B" stroke-opacity="0.25" stroke-width="1">
+                  <line x1="0" y1="44" x2="420" y2="44"/><line x1="0" y1="88" x2="420" y2="88"/>
+                  <line x1="0" y1="132" x2="420" y2="132"/><line x1="0" y1="176" x2="420" y2="176"/>
+                </g>
+                <path d="M0 170 C40 165, 60 145, 95 140 C130 135, 150 150, 185 120 C220 90, 240 100, 275 78 C310 56, 330 65, 365 45 C385 34, 400 30, 420 24 V220 H0 Z" fill="url(#chartFill)"/>
+                <path d="M0 170 C40 165, 60 145, 95 140 C130 135, 150 150, 185 120 C220 90, 240 100, 275 78 C310 56, 330 65, 365 45 C385 34, 400 30, 420 24" stroke="#6B8B8E" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M0 185 C50 180, 80 175, 120 165 C160 155, 190 160, 230 145 C270 130, 300 135, 340 115 C370 100, 395 95, 420 88" stroke="#346260" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+                <circle cx="275" cy="78" r="5" fill="#080B0B" stroke="#6B8B8E" stroke-width="2"/>
+                <circle cx="365" cy="45" r="5" fill="#080B0B" stroke="#6B8B8E" stroke-width="2"/>
+              </svg>
             </div>
             <div class="visual-metrics">
-              <div class="metric">
-                <span class="metric-label">IT Foundation</span>
-                <div class="metric-bar"><span style="--w:88%"></span></div>
+              <div class="v-metric">
+                <span class="v-metric-label">Model accuracy</span>
+                <span class="v-metric-value">94.2%</span>
               </div>
-              <div class="metric">
-                <span class="metric-label">BI Clarity</span>
-                <div class="metric-bar"><span style="--w:76%"></span></div>
+              <div class="v-metric">
+                <span class="v-metric-label">Processing time</span>
+                <span class="v-metric-value">1.2s</span>
               </div>
-              <div class="metric">
-                <span class="metric-label">AI Readiness</span>
-                <div class="metric-bar"><span style="--w:64%"></span></div>
+              <div class="v-metric">
+                <span class="v-metric-label">Data pipelines</span>
+                <span class="v-metric-value">Active</span>
               </div>
             </div>
-            <div class="visual-note">
-              <p class="note-title">Mutual growth, measurable progress</p>
-              <p>We align technology, data, and people around shared milestones.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Our Services</p>
+          <h2 class="section-title">End-to-end data &amp; AI capabilities</h2>
+          <p class="section-desc">From strategy to implementation, we deliver the expertise you need to unlock the full potential of your data.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 3"/><path d="M8 3.5L6 2M16 3.5L18 2"/></svg>
+            </div>
+            <h3 class="service-title">Data Strategy</h3>
+            <p class="service-desc">Define a clear roadmap for your data initiatives. We align your data capabilities with business objectives to create lasting value.</p>
+            <span class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><rect x="5" y="10" width="3" height="7" rx="0.5"/><rect x="10.5" y="6" width="3" height="11" rx="0.5"/><rect x="16" y="3" width="3" height="14" rx="0.5"/></svg>
+            </div>
+            <h3 class="service-title">Analytics &amp; Business Intelligence</h3>
+            <p class="service-desc">Turn raw data into clear, actionable insights. We build dashboards and reporting systems that empower informed decision-making.</p>
+            <span class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4c0 1.5-.8 2.8-2 3.5V11h3a3 3 0 0 1 3 3v1h.5a1.5 1.5 0 0 1 0 3H20v.5a1.5 1.5 0 0 1-3 0V18h-2v.5a1.5 1.5 0 0 1-3 0V18H10v.5a1.5 1.5 0 0 1-3 0V18h-.5a1.5 1.5 0 0 1 0-3H7v-1a3 3 0 0 1 3-3h3V9.5A4 4 0 0 1 12 2z"/></svg>
+            </div>
+            <h3 class="service-title">Data Science &amp; Machine Learning</h3>
+            <p class="service-desc">Leverage advanced algorithms and predictive models to uncover patterns, forecast trends, and automate complex decisions.</p>
+            <span class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v4H4zM4 14h16v4H4z"/><circle cx="7.5" cy="8" r="0.5" fill="currentColor"/><circle cx="7.5" cy="16" r="0.5" fill="currentColor"/><path d="M12 10v4"/></svg>
+            </div>
+            <h3 class="service-title">Data Engineering</h3>
+            <p class="service-desc">Build robust, scalable data infrastructure. We design pipelines and architectures that ensure your data is reliable and accessible.</p>
+            <span class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"/><path d="M19 15l.75 2.25L22 18l-2.25.75L19 21l-.75-2.25L16 18l2.25-.75L19 15z"/></svg>
+            </div>
+            <h3 class="service-title">AI Integration</h3>
+            <p class="service-desc">Seamlessly embed AI into your existing workflows and products. We deliver practical AI solutions that create real business impact.</p>
+            <span class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </article>
+          <article class="service-card service-card--cta">
+            <h3 class="service-title">Need a custom solution?</h3>
+            <p class="service-desc">Every business is unique. Let’s discuss how we can tailor our expertise to your specific challenges and goals.</p>
+            <a href="#contact" class="btn btn-primary">Get in Touch</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Challenges & Value -->
+    <section class="section section--surface" id="challenges">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <p class="eyebrow">Why Devoq</p>
+          <h2 class="section-title">From complex challenges to clear outcomes</h2>
+          <p class="section-desc">We bridge the gap between your data challenges and measurable business value through strategic consulting and technical excellence.</p>
+        </div>
+        <div class="challenges-grid">
+          <div class="challenge-col">
+            <p class="col-label">Common challenges</p>
+            <div class="challenge-item">
+              <span class="challenge-num">01</span>
+              <div>
+                <h3 class="challenge-title">Fragmented data</h3>
+                <p class="challenge-desc">Information scattered across systems, making it difficult to get a unified view of your business.</p>
+              </div>
+            </div>
+            <div class="challenge-item">
+              <span class="challenge-num">02</span>
+              <div>
+                <h3 class="challenge-title">Inefficient processes</h3>
+                <p class="challenge-desc">Manual workflows and outdated systems slowing down operations and increasing costs.</p>
+              </div>
+            </div>
+            <div class="challenge-item">
+              <span class="challenge-num">03</span>
+              <div>
+                <h3 class="challenge-title">Poor visibility</h3>
+                <p class="challenge-desc">Lack of clear reporting and analytics, leading to decisions based on incomplete information.</p>
+              </div>
+            </div>
+          </div>
+          <div class="value-col">
+            <p class="col-label col-label--accent">The Devoq value</p>
+            <div class="value-item">
+              <div class="value-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6L9 17l-5-5"/></svg></div>
+              <div>
+                <h3 class="challenge-title">Unified data ecosystem</h3>
+                <p class="challenge-desc">Integrated data platforms that provide a single source of truth across your organization.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6L9 17l-5-5"/></svg></div>
+              <div>
+                <h3 class="challenge-title">Intelligent automation</h3>
+                <p class="challenge-desc">AI-powered workflows that reduce manual effort and accelerate business processes.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6L9 17l-5-5"/></svg></div>
+              <div>
+                <h3 class="challenge-title">Actionable intelligence</h3>
+                <p class="challenge-desc">Clear dashboards and predictive insights that enable confident, data-driven decisions.</p>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="services" aria-labelledby="services-title">
+    <!-- Testimonials & Trust -->
+    <section class="section" id="testimonials">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Core Services</p>
-          <h2 id="services-title">Practical capabilities for sustainable growth</h2>
-          <p class="section-lead">From solid foundations to smarter decisions, we help you build systems that support your team today and scale with you tomorrow.</p>
+        <div class="section-header">
+          <p class="eyebrow">Client Perspectives</p>
+          <h2 class="section-title">Trusted by teams that value precision</h2>
+          <p class="section-desc">We partner with organizations to deliver data and AI solutions that create meaningful, measurable impact.</p>
         </div>
-        <div class="cards-grid">
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-quote">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" class="quote-icon" aria-hidden="true"><path d="M10 11H6a1 1 0 0 1-1-1V8a3 3 0 0 1 3-3h1v2H8a1 1 0 0 0-1 1v1h3v5a2 2 0 0 1-2 2H7v-2h1a1 1 0 0 0 1-1v-2zm9 0h-4a1 1 0 0 1-1-1V8a3 3 0 0 1 3-3h1v2h-1a1 1 0 0 0-1 1v1h3v5a2 2 0 0 1-2 2h-1v-2h1a1 1 0 0 0 1-1v-2z" fill="currentColor"/></svg>
+              <p>“Devoq helped us consolidate fragmented data sources into a unified platform. Their strategic approach gave us clarity we never had before.”</p>
             </div>
-            <h3>IT &amp; Systems Foundation</h3>
-            <p>Reliable infrastructure, cloud/local setup, security hardening, and system integration that keep your operations stable and ready to scale.</p>
-            <ul class="card-list">
-              <li>Infrastructure &amp; cloud setup</li>
-              <li>Security hardening</li>
-              <li>System integration</li>
-            </ul>
+            <div class="testimonial-author">
+              <div class="author-avatar">OD</div>
+              <div>
+                <p class="author-name">Operations Director</p>
+                <p class="author-role">Manufacturing Organization</p>
+              </div>
+            </div>
           </article>
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M7 16V9m5 7V5m5 11v-7"/></svg>
+          <article class="testimonial-card">
+            <div class="testimonial-quote">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" class="quote-icon" aria-hidden="true"><path d="M10 11H6a1 1 0 0 1-1-1V8a3 3 0 0 1 3-3h1v2H8a1 1 0 0 0-1 1v1h3v5a2 2 0 0 1-2 2H7v-2h1a1 1 0 0 0 1-1v-2zm9 0h-4a1 1 0 0 1-1-1V8a3 3 0 0 1 3-3h1v2h-1a1 1 0 0 0-1 1v1h3v5a2 2 0 0 1-2 2h-1v-2h1a1 1 0 0 0 1-1v-2z" fill="currentColor"/></svg>
+              <p>“The analytics dashboards they built transformed how we make decisions. We now have real-time visibility into performance across every channel.”</p>
             </div>
-            <h3>Business Intelligence (BI)</h3>
-            <p>Clean data pipelines, metrics, and reporting dashboards that anchor decision-making and give your team clarity they can trust.</p>
-            <ul class="card-list">
-              <li>Data pipelines &amp; quality</li>
-              <li>Metrics &amp; KPI design</li>
-              <li>Reporting dashboards</li>
-            </ul>
-          </article>
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3m6.36 1.64-2.12 2.12M21 12h-3m-1.64 6.36-2.12-2.12M12 21v-3m-6.36-1.64 2.12-2.12M3 12h3m1.64-6.36 2.12 2.12"/><circle cx="12" cy="12" r="3"/></svg>
+            <div class="testimonial-author">
+              <div class="author-avatar">VP</div>
+              <div>
+                <p class="author-name">VP of Digital Strategy</p>
+                <p class="author-role">Retail &amp; E-commerce Company</p>
+              </div>
             </div>
-            <h3>Applied AI &amp; Automation</h3>
-            <p>Practical workflows, retrieval/automation tools, and human-in-the-loop guardrails where they add real ROI—never AI for AI's sake.</p>
-            <ul class="card-list">
-              <li>Workflow automation</li>
-              <li>Retrieval &amp; AI tools</li>
-              <li>Human-in-the-loop guardrails</li>
-            </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="process" aria-labelledby="process-title">
+    <!-- Industry Solutions -->
+    <section class="section section--surface" id="industries">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">How We Work Together</p>
-          <h2 id="process-title">A simple path to shared milestones</h2>
-          <p class="section-lead">We keep the process transparent, collaborative, and focused on building capability inside your team as we deliver.</p>
+        <div class="section-header">
+          <p class="eyebrow">Industry Solutions</p>
+          <h2 class="section-title">Expertise across key industries</h2>
+          <p class="section-desc">We bring deep domain knowledge and technical capability to solve industry-specific challenges with data and AI.</p>
         </div>
-        <ol class="process-grid">
-          <li class="process-step">
-            <span class="step-num">01</span>
-            <h3>Audit &amp; Align</h3>
-            <p>We assess your current systems, data, and goals to identify opportunities, risks, and the outcomes that matter most.</p>
-          </li>
-          <li class="process-step">
-            <span class="step-num">02</span>
-            <h3>Build &amp; Integrate</h3>
-            <p>We implement practical solutions that fit your workflow, integrating cleanly with the tools and processes your team already uses.</p>
-          </li>
-          <li class="process-step">
-            <span class="step-num">03</span>
-            <h3>Grow Together</h3>
-            <p>We transfer knowledge, measure progress, and refine over time—so your team gains confidence and capability with every milestone.</p>
-          </li>
-        </ol>
+        <div class="industries-grid">
+          <article class="industry-card">
+            <div class="industry-visual">
+              <div class="industry-icon-wrap">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M4 20V8l8-5 8 5v12"/><path d="M9 20v-6h6v6"/><path d="M9 10h.01M15 10h.01"/></svg>
+              </div>
+              <span class="industry-index">01</span>
+            </div>
+            <h3 class="industry-title">Manufacturing</h3>
+            <p class="industry-desc">Optimize production lines, predict maintenance needs, and improve supply chain visibility with AI-driven analytics and intelligent automation.</p>
+            <a href="#contact" class="industry-link">Explore solutions <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="industry-card">
+            <div class="industry-visual">
+              <div class="industry-icon-wrap">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              </div>
+              <span class="industry-index">02</span>
+            </div>
+            <h3 class="industry-title">Retail &amp; E-commerce</h3>
+            <p class="industry-desc">Personalize customer experiences, optimize inventory, and unlock revenue growth through demand forecasting and behavioral analytics.</p>
+            <a href="#contact" class="industry-link">Explore solutions <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="industry-card">
+            <div class="industry-visual">
+              <div class="industry-icon-wrap">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg>
+              </div>
+              <span class="industry-index">03</span>
+            </div>
+            <h3 class="industry-title">Financial Services</h3>
+            <p class="industry-desc">Strengthen risk management, detect fraud, and enhance customer intelligence with secure, compliant data and machine learning solutions.</p>
+            <a href="#contact" class="industry-link">Explore solutions <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="section" id="diagnostic" aria-labelledby="diagnostic-title">
-      <div class="container diagnostic-grid">
-        <div class="diagnostic-copy">
-          <p class="eyebrow">Quick Readiness Check</p>
-          <h2 id="diagnostic-title">Where can BiGrow help you grow?</h2>
-          <p class="section-lead">Select the challenges you're facing. We'll suggest a practical starting point and carry your priorities into the conversation.</p>
-
-          <form class="diagnostic-form" id="diagnostic-form">
-            <fieldset class="check-group">
-              <legend class="sr-only">Select your current challenges</legend>
-              <label class="check-item">
-                <input type="checkbox" name="challenge" value="it" data-label="Legacy/fragile IT setup">
-                <span class="check-control" aria-hidden="true"></span>
-                <span class="check-text">
-                  <span class="check-title">Legacy/fragile IT setup</span>
-                  <span class="check-desc">Systems are hard to maintain, insecure, or not scaling well.</span>
-                </span>
-              </label>
-              <label class="check-item">
-                <input type="checkbox" name="challenge" value="data" data-label="Fragmented data/spreadsheets">
-                <span class="check-control" aria-hidden="true"></span>
-                <span class="check-text">
-                  <span class="check-title">Fragmented data/spreadsheets</span>
-                  <span class="check-desc">Data lives in silos, making it hard to get a reliable view.</span>
-                </span>
-              </label>
-              <label class="check-item">
-                <input type="checkbox" name="challenge" value="reporting" data-label="Slow or manual reporting">
-                <span class="check-control" aria-hidden="true"></span>
-                <span class="check-text">
-                  <span class="check-title">Slow or manual reporting</span>
-                  <span class="check-desc">Reports take too long to build and arrive after decisions are needed.</span>
-                </span>
-              </label>
-              <label class="check-item">
-                <input type="checkbox" name="challenge" value="ai" data-label="Unclear AI ROI/readiness">
-                <span class="check-control" aria-hidden="true"></span>
-                <span class="check-text">
-                  <span class="check-title">Unclear AI ROI/readiness</span>
-                  <span class="check-desc">You're curious about AI but unsure where it adds real value safely.</span>
-                </span>
-              </label>
-            </fieldset>
-          </form>
+    <!-- Insights -->
+    <section class="section" id="insights">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Insights &amp; Perspectives</p>
+          <h2 class="section-title">Latest thinking on data &amp; AI</h2>
+          <p class="section-desc">Expert perspectives, practical guides, and industry analysis to help you navigate the evolving data landscape.</p>
         </div>
-
-        <aside class="recommendation" aria-labelledby="recommendation-title">
-          <p class="recommendation-label">Recommended starting point</p>
-          <h3 id="recommendation-title">Let's map your growth path</h3>
-          <p class="recommendation-summary" id="recommendation-summary" aria-live="polite">Select any challenges on the left to get a tailored recommendation. We'll help you prioritize the highest-impact next step.</p>
-          <div class="recommendation-tags" id="recommendation-tags" aria-live="polite"></div>
-          <a class="btn btn-primary recommendation-cta" href="#contact" id="diagnostic-cta">Discuss these priorities</a>
-        </aside>
+        <div class="insights-layout">
+          <article class="insight-featured">
+            <div class="insight-visual insight-visual--featured">
+              <div class="insight-visual-inner">
+                <svg viewBox="0 0 400 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="400" height="240" fill="#0E1313"/>
+                  <g stroke="#546B6B" stroke-opacity="0.2"><line x1="0" y1="60" x2="400" y2="60"/><line x1="0" y1="120" x2="400" y2="120"/><line x1="0" y1="180" x2="400" y2="180"/><line x1="80" y1="0" x2="80" y2="240"/><line x1="160" y1="0" x2="160" y2="240"/><line x1="240" y1="0" x2="240" y2="240"/><line x1="320" y1="0" x2="320" y2="240"/></g>
+                  <circle cx="200" cy="120" r="60" stroke="#6B8B8E" stroke-opacity="0.35" stroke-width="1.5"/>
+                  <circle cx="200" cy="120" r="35" stroke="#346260" stroke-opacity="0.5" stroke-width="1.5"/>
+                  <circle cx="200" cy="120" r="10" fill="#6B8B8E" fill-opacity="0.3" stroke="#6B8B8E" stroke-width="1.5"/>
+                  <path d="M200 60 L240 100 L230 150 L170 150 L160 100 Z" stroke="#6B8B8E" stroke-width="1.5" fill="#6B8B8E" fill-opacity="0.06"/>
+                </svg>
+              </div>
+              <span class="insight-tag">Featured</span>
+            </div>
+            <div class="insight-body">
+              <p class="insight-meta">Strategy &middot; 8 min read</p>
+              <h3 class="insight-title">Building a data strategy that drives real business outcomes</h3>
+              <p class="insight-excerpt">A practical framework for aligning data initiatives with organizational goals, ensuring every investment delivers measurable value.</p>
+            </div>
+          </article>
+          <div class="insights-list">
+            <p class="insights-list-label">Recent articles</p>
+            <article class="insight-item">
+              <div class="insight-item-visual">
+                <svg viewBox="0 0 120 80" fill="none" aria-hidden="true"><rect width="120" height="80" fill="#0E1313"/><path d="M15 60 L35 45 L55 50 L75 30 L105 35" stroke="#6B8B8E" stroke-width="1.5" stroke-linecap="round"/><circle cx="75" cy="30" r="3" fill="#346260"/></svg>
+              </div>
+              <div>
+                <p class="insight-meta">Analytics &middot; 5 min read</p>
+                <h3 class="insight-item-title">Making BI dashboards that actually get used</h3>
+              </div>
+            </article>
+            <article class="insight-item">
+              <div class="insight-item-visual">
+                <svg viewBox="0 0 120 80" fill="none" aria-hidden="true"><rect width="120" height="80" fill="#0E1313"/><rect x="25" y="45" width="12" height="20" rx="1" fill="#346260" fill-opacity="0.5"/><rect x="45" y="32" width="12" height="33" rx="1" fill="#546B6B" fill-opacity="0.5"/><rect x="65" y="20" width="12" height="45" rx="1" fill="#6B8B8E" fill-opacity="0.4"/></svg>
+              </div>
+              <div>
+                <p class="insight-meta">Machine Learning &middot; 6 min read</p>
+                <h3 class="insight-item-title">When to use machine learning — and when not to</h3>
+              </div>
+            </article>
+            <p class="insights-list-label insights-list-label--spaced">Popular</p>
+            <article class="insight-item">
+              <div class="insight-item-visual">
+                <svg viewBox="0 0 120 80" fill="none" aria-hidden="true"><rect width="120" height="80" fill="#0E1313"/><circle cx="60" cy="40" r="18" stroke="#6B8B8E" stroke-opacity="0.4" stroke-width="1.5"/><path d="M60 22v36M42 40h36" stroke="#546B6B" stroke-opacity="0.4" stroke-width="1"/></svg>
+              </div>
+              <div>
+                <p class="insight-meta">AI Integration &middot; 7 min read</p>
+                <h3 class="insight-item-title">Integrating AI into legacy enterprise systems</h3>
+              </div>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section-dark" id="contact" aria-labelledby="contact-title">
+    <!-- Contact / CTA -->
+    <section class="section section--surface" id="contact">
       <div class="container contact-grid">
-        <div class="contact-copy">
-          <p class="eyebrow">Discovery Call</p>
-          <h2 id="contact-title">Ready to grow with us?</h2>
-          <p class="contact-lead">Tell us where you are today and what you want to achieve. We'll follow up with a practical next step—no pressure, no jargon-heavy sales pitch.</p>
+        <div class="contact-content">
+          <p class="eyebrow">Get in Touch</p>
+          <h2 class="section-title">Let’s build something intelligent together</h2>
+          <p class="section-desc">Ready to transform your data into a strategic advantage? Reach out to discuss your challenges and discover how we can help.</p>
           <div class="contact-details">
             <div class="contact-detail">
-              <span class="detail-label">What to expect</span>
-              <p>A focused conversation about your goals, current challenges, and opportunities for mutual growth.</p>
+              <span class="contact-detail-label">Email</span>
+              <a href="mailto:hello@devoq.io" class="contact-detail-value">hello@devoq.io</a>
             </div>
             <div class="contact-detail">
-              <span class="detail-label">Our promise</span>
-              <p>Clear recommendations, honest scope, and knowledge transfer built into every engagement.</p>
+              <span class="contact-detail-label">Location</span>
+              <span class="contact-detail-value">Global / Remote-first</span>
             </div>
           </div>
         </div>
-
-        <div class="contact-form-wrap">
-          <form class="contact-form" id="contact-form" novalidate>
-            <div class="field">
-              <label for="name">Name</label>
-              <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error" placeholder="Your name">
-              <p class="field-error" id="name-error" aria-live="polite"></p>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name" class="form-label">Full name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="John Smith" required>
             </div>
-            <div class="field">
-              <label for="email">Work Email</label>
-              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error" placeholder="you@company.com">
-              <p class="field-error" id="email-error" aria-live="polite"></p>
+            <div class="form-field">
+              <label for="email" class="form-label">Email address</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="john@company.com" required>
             </div>
-            <div class="field">
-              <label for="company">Company</label>
-              <input type="text" id="company" name="company" autocomplete="organization" required aria-describedby="company-error" placeholder="Your company">
-              <p class="field-error" id="company-error" aria-live="polite"></p>
-            </div>
-            <div class="field">
-              <label for="message">How can we help?</label>
-              <textarea id="message" name="message" rows="5" required aria-describedby="message-error" placeholder="Tell us about your goals, challenges, or the outcome you're looking for..."></textarea>
-              <p class="field-error" id="message-error" aria-live="polite"></p>
-            </div>
-            <button type="submit" class="btn btn-primary btn-submit">Send Inquiry</button>
-            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          </form>
-        </div>
+          </div>
+          <div class="form-field">
+            <label for="company" class="form-label">Company</label>
+            <input type="text" id="company" name="company" class="form-input" placeholder="Your company name">
+          </div>
+          <div class="form-field">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell us about your project..." rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn--full">Send Message</button>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
   </main>
 
+  <!-- Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <a class="brand" href="#top" aria-label="BiGrow home">
-          <img src="bigrow-logo.svg" alt="" class="brand-mark" width="36" height="36">
-          <span class="brand-text">
-            <span class="brand-name">BiGrow</span>
-            <span class="brand-tagline">Grow with us.</span>
-          </span>
-        </a>
-        <p class="footer-copy">IT, Business Intelligence, and practical AI—built for mutual growth.</p>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a class="brand" href="#hero" aria-label="Devoq home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="10" height="10" rx="2" stroke="#6B8B8E" stroke-width="1.8"/>
+                <rect x="16" y="2" width="10" height="10" rx="2" stroke="#6B8B8E" stroke-width="1.8" opacity="0.55"/>
+                <rect x="2" y="16" width="10" height="10" rx="2" stroke="#6B8B8E" stroke-width="1.8" opacity="0.55"/>
+                <rect x="16" y="16" width="10" height="10" rx="2" fill="#346260" stroke="#6B8B8E" stroke-width="1.2"/>
+              </svg>
+            </span>
+            <span class="brand-name">Devoq</span>
+          </a>
+          <p class="footer-tagline">Transforming data into actionable intelligence for forward-thinking businesses.</p>
+        </div>
+        <div class="footer-nav-cols">
+          <div class="footer-col">
+            <p class="footer-col-title">Services</p>
+            <ul>
+              <li><a href="#services">Data Strategy</a></li>
+              <li><a href="#services">Analytics &amp; BI</a></li>
+              <li><a href="#services">Data Science &amp; ML</a></li>
+              <li><a href="#services">Data Engineering</a></li>
+              <li><a href="#services">AI Integration</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-title">Industries</p>
+            <ul>
+              <li><a href="#industries">Manufacturing</a></li>
+              <li><a href="#industries">Retail &amp; E-commerce</a></li>
+              <li><a href="#industries">Financial Services</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-title">Company</p>
+            <ul>
+              <li><a href="#insights">Insights</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <div class="footer-meta">
-        <a href="#contact" class="footer-link">Book a Discovery Call</a>
-        <p class="footer-small">&copy; 2026 BiGrow. All rights reserved.</p>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Devoq. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <script src="app.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
