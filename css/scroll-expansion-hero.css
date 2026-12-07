@@ -251,6 +251,26 @@ button { font: inherit; color: inherit; background: none; border: none; padding:
   color: var(--ink);
 }
 .brand-accent { color: var(--accent); }
+.brand-logo-img {
+  display: block;
+  height: 44px;
+  width: auto;
+  max-width: 180px;
+  object-fit: contain;
+}
+.footer-logo-img {
+  display: block;
+  height: 56px;
+  width: auto;
+  max-width: 220px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+.footer .footer-logo-img {
+  background: #ffffff;
+  padding: 6px 10px;
+  border-radius: 2px;
+}
 .nav-list { display: flex; align-items: center; gap: 28px; list-style: none; }
 .nav-link {
   font-size: 1rem;
