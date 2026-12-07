@@ -370,6 +370,7 @@ h2, h3, h4, .sub, .lead { font-weight: 700; }
   color: var(--ink);
   margin: 0 0 24px;
 }
+.content-title .accent { color: var(--ink); }
 .content-lead {
   font-size: 1.25rem;
   line-height: 1.85;
