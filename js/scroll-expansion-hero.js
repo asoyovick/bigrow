@@ -10,8 +10,19 @@ export class ScrollExpandMedia {
       mediaType: options.mediaType || 'video',
       mediaSrc: options.mediaSrc || '',
       posterSrc: options.posterSrc || '',
+      mediaAlt: options.mediaAlt || options.title || 'Hero media',
       bgImageSrc: options.bgImageSrc || '',
+      bgSrcset: options.bgSrcset || '',
+      bgSizes: options.bgSizes || '',
+      bgFetchPriority: options.bgFetchPriority || '',
+      bgLoading: options.bgLoading || 'eager',
+      bgNoOverlay: options.bgNoOverlay === true,
+      bgFilter: typeof options.bgFilter === 'string' ? options.bgFilter : 'grayscale(100%)',
+      bgFadePower: typeof options.bgFadePower === 'number' ? options.bgFadePower : 2,
+      mediaTintStart: typeof options.mediaTintStart === 'number' ? options.mediaTintStart : 0.7,
+      mediaTintEnd: typeof options.mediaTintEnd === 'number' ? options.mediaTintEnd : 0.4,
       title: options.title || '',
+      titleHtml: options.titleHtml || '',
       date: options.date || '',
       scrollToExpand: options.scrollToExpand || 'Scroll to expand',
     };
@@ -47,7 +58,7 @@ export class ScrollExpandMedia {
     const contentNode = existingContent ? existingContent : document.createElement('div');
     if (!existingContent) contentNode.setAttribute('data-hero-content', '');
 
-    this.container.classList.add('seh');
+    this.container.classList.add('seh', 'seh--js');
     this.container.setAttribute('tabindex', '0');
 
     this.section = document.createElement('section');
@@ -60,10 +71,17 @@ export class ScrollExpandMedia {
     this.bgImg = document.createElement('img');
     this.bgImg.alt = '';
     this.bgImg.src = this.opts.bgImageSrc;
-    this.bgImg.loading = 'eager';
-    const bgTint = document.createElement('div');
-    bgTint.className = 'seh__bg-tint';
-    this.bg.append(this.bgImg, bgTint);
+    if (this.opts.bgSrcset) this.bgImg.srcset = this.opts.bgSrcset;
+    if (this.opts.bgSizes) this.bgImg.sizes = this.opts.bgSizes;
+    this.bgImg.loading = this.opts.bgLoading || 'eager';
+    if (this.opts.bgFetchPriority) this.bgImg.fetchPriority = this.opts.bgFetchPriority;
+    if (this.opts.bgFilter) this.bgImg.style.filter = this.opts.bgFilter;
+    this.bg.append(this.bgImg);
+    if (!this.opts.bgNoOverlay) {
+      const bgTint = document.createElement('div');
+      bgTint.className = 'seh__bg-tint';
+      this.bg.append(bgTint);
+    }
 
     // Stage
     this.stage = document.createElement('div');
@@ -94,7 +112,11 @@ export class ScrollExpandMedia {
 
     this.titleEl = document.createElement('h1');
     this.titleEl.className = 'seh__title';
-    this.titleEl.textContent = this.opts.title;
+    if (this.opts.titleHtml) {
+      this.titleEl.innerHTML = this.opts.titleHtml;
+    } else {
+      this.titleEl.textContent = this.opts.title;
+    }
 
     this.hintEl = document.createElement('p');
     this.hintEl.className = 'seh__hint';
@@ -121,7 +143,7 @@ export class ScrollExpandMedia {
     this.mediaSlot.innerHTML = '';
     const type = this.opts.mediaType;
     const src = this.opts.mediaSrc;
-    const title = this.opts.title || 'Hero media';
+    const title = this.opts.mediaAlt || this.opts.title || 'Hero media';
 
     if (type === 'video') {
       if (this._isYouTube(src)) {
@@ -380,8 +402,10 @@ export class ScrollExpandMedia {
     const maxWidth = vw;
     const mediaWidth = 300 + p * (maxWidth - 300);
     const mediaHeight = 400 + p * (isMobile ? 220 : 420);
-    const bgOpacity = 1 - p;
-    const tintOpacity = this.opts.mediaType === 'video' ? (0.5 - p * 0.3) : (0.7 - p * 0.3);
+    const bgOpacity = 1 - Math.pow(p, this.opts.bgFadePower);
+    const tintStart = this.opts.mediaTintStart;
+    const tintEnd = this.opts.mediaTintEnd;
+    const tintOpacity = tintStart - p * (tintStart - tintEnd);
 
     // Batch DOM writes: --p, width, height (+ opacity/class for state)
     this.container.style.setProperty('--p', String(p));
@@ -391,5 +415,6 @@ export class ScrollExpandMedia {
     this.bg.style.opacity = String(bgOpacity);
     this.mediaTint.style.opacity = String(tintOpacity);
     this.content.classList.toggle('is-visible', this.showContent);
+    this.content.inert = !this.showContent;
   }
 }
