@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="BiGrow bridges commercial strategy and technical execution so organisations can scale on reliable systems, trustworthy data, and practical automation. Grow with us.">
+  <meta name="description" content="BiGrow bridges commercial strategy and technical execution so organizations can scale on reliable systems, trustworthy data, and practical automation. Grow with us.">
   <title>BiGrow | Grow with us.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,7 +25,16 @@
 
       <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
         <ul class="nav-list">
-          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item nav-item--has-dropdown">
+            <a class="nav-link nav-link--dropdown" href="services.html" aria-haspopup="true" aria-expanded="false">You <span class="nav-caret" aria-hidden="true"></span></a>
+            <ul class="nav-dropdown" aria-label="You services">
+              <li><a class="nav-dropdown-link" href="services.html#growth">Digital Growth Strategy</a></li>
+              <li><a class="nav-dropdown-link" href="services.html#it">IT Infrastructure &amp; Systems</a></li>
+              <li><a class="nav-dropdown-link" href="services.html#bi">Business Intelligence</a></li>
+              <li><a class="nav-dropdown-link" href="services.html#ai">Applied AI &amp; Automation</a></li>
+              <li><a class="nav-dropdown-link" href="services.html#security">Cybersecurity &amp; Resilience</a></li>
+            </ul>
+          </li>
           <li class="nav-item"><a class="nav-link" href="#us">Us</a></li>
           <li class="nav-item"><a class="nav-link" href="#together">Together</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
@@ -35,12 +44,13 @@
   </header>
 
   <main>
+    <h1 class="sr-only">Grow with us.</h1>
     <!-- Scroll Expansion Hero -->
     <div class="seh" id="hero">
       <div class="seh__content" data-hero-content>
         <p class="eyebrow"><span>The BiGrow perspective</span></p>
         <h2 class="content-title">Growth works best when strategy, systems, and security move <span class="accent">together.</span></h2>
-        <p class="content-lead">BiGrow bridges commercial strategy and technical execution so organisations can scale on reliable systems, trustworthy data, and practical automation. We start with clear priorities, strengthen core systems and security foundations, and apply AI where it creates measurable operational value.</p>
+        <p class="content-lead">BiGrow bridges commercial strategy and technical execution so organizations can scale on reliable systems, trustworthy data, and practical automation. We start with clear priorities, strengthen core systems and security foundations, and apply AI where it creates measurable operational value.</p>
       </div>
     </div>
 
@@ -54,30 +64,36 @@
         <div class="cap-grid">
           <article class="cap-card">
             <p class="cap-num">01</p>
-            <h3 class="cap-title">Digital Growth Strategy</h3>
+            <h3 class="cap-title"><a class="cap-link" href="services.html#growth">Digital Growth Strategy</a></h3>
             <p class="cap-desc">Clear priorities and a roadmap that connects ambition to measurable action.</p>
+            <p class="cap-desc cap-desc--more">Maturity audits, 6 to 18 month roadmaps and funnel digitization.</p>
           </article>
           <article class="cap-card">
             <p class="cap-num">02</p>
-            <h3 class="cap-title">IT Infrastructure &amp; Systems</h3>
+            <h3 class="cap-title"><a class="cap-link" href="services.html#it">IT Infrastructure &amp; Systems</a></h3>
             <p class="cap-desc">Reliable foundations that scale with your business, without unnecessary complexity.</p>
+            <p class="cap-desc cap-desc--more">System and API integrations, cloud setup and custom internal tools.</p>
           </article>
           <article class="cap-card">
             <p class="cap-num">03</p>
-            <h3 class="cap-title">Business Intelligence</h3>
+            <h3 class="cap-title"><a class="cap-link" href="services.html#bi">Business Intelligence</a></h3>
             <p class="cap-desc">Trustworthy data and reporting that give your team clarity when it counts.</p>
+            <p class="cap-desc cap-desc--more">Data pipelines, KPI dashboards and consistent reporting.</p>
           </article>
           <article class="cap-card">
             <p class="cap-num">04</p>
-            <h3 class="cap-title">Applied AI &amp; Automation</h3>
+            <h3 class="cap-title"><a class="cap-link" href="services.html#ai">Applied AI &amp; Automation</a></h3>
             <p class="cap-desc">Practical automation and AI applied where they create real operational value.</p>
+            <p class="cap-desc cap-desc--more">AI readiness assessments, private knowledge search and guarded automation.</p>
           </article>
           <article class="cap-card">
             <p class="cap-num">05</p>
-            <h3 class="cap-title">Cybersecurity &amp; Resilience</h3>
+            <h3 class="cap-title"><a class="cap-link" href="services.html#security">Cybersecurity &amp; Resilience</a></h3>
             <p class="cap-desc">Security built in from the start, so growth stays confident and protected.</p>
+            <p class="cap-desc cap-desc--more">Security reviews, least-privilege access and continuity planning.</p>
           </article>
         </div>
+        <p class="services-more"><a class="services-more-link" href="services.html">View all services</a></p>
       </div>
     </section>
 
@@ -95,15 +111,29 @@
     </section>
 
     <section class="page-section page-section--border" id="together" aria-label="Together">
-      <div class="page-container split">
-        <div>
+      <div class="page-container">
+        <div class="section-head">
           <p class="eyebrow"><span>Together</span></p>
-          <h2 class="content-title">Let&rsquo;s build what&rsquo;s <span class="accent">next.</span></h2>
+          <h2 class="content-title">Strategy first. <span class="accent">Then the foundations. Then AI.</span></h2>
         </div>
-        <div>
-          <p class="content-lead">Whether you&rsquo;re sharpening your digital strategy, strengthening your systems, or exploring what AI can realistically do for your business, we&rsquo;re ready to think it through with you.</p>
-          <a class="btn-primary" href="#contact">Let&rsquo;s talk</a>
+        <div class="steps-grid">
+          <article class="step-card">
+            <p class="step-num">01</p>
+            <h3 class="step-title">Start with clear priorities</h3>
+            <p class="step-desc">We begin with your commercial goals, not with a tool.</p>
+          </article>
+          <article class="step-card">
+            <p class="step-num">02</p>
+            <h3 class="step-title">Strengthen the foundations</h3>
+            <p class="step-desc">Core systems, data and security come before anything flashy.</p>
+          </article>
+          <article class="step-card">
+            <p class="step-num">03</p>
+            <h3 class="step-title">Apply AI where it pays</h3>
+            <p class="step-desc">We use AI only where it creates measurable operational value.</p>
+          </article>
         </div>
+        <p class="services-more"><a class="services-more-link" href="services.html">See our services</a></p>
       </div>
     </section>
 

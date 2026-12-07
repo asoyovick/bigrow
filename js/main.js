@@ -1,4 +1,5 @@
 import { ScrollExpandMedia } from './scroll-expansion-hero.js';
+import { initNav } from './nav.js';
 
 const heroEl = document.getElementById('hero');
 
@@ -19,8 +20,8 @@ const videoMedia = {
 const hero = new ScrollExpandMedia(heroEl, {
   ...imageMedia,
   title: 'Grow with us.',
-  date: 'Digital growth · IT · BI · AI · Security',
-  scrollToExpand: '',
+  date: 'Digital growth, IT, BI, AI and security',
+  scrollToExpand: 'Scroll to expand',
 });
 
 // Unlock hero when in-page nav links are used
@@ -91,32 +92,4 @@ toggleWrap.querySelectorAll('.media-toggle__btn').forEach((b) => {
 // apply fallbacks to hero images after build
 applyMediaFallbacks();
 
-// Mobile nav toggle
-const navToggle = document.getElementById('nav-toggle');
-const siteNav = document.getElementById('site-nav');
-if (navToggle && siteNav) {
-  navToggle.addEventListener('click', () => {
-    const open = siteNav.classList.toggle('is-open');
-    navToggle.classList.toggle('is-open', open);
-    navToggle.setAttribute('aria-expanded', String(open));
-    navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-  });
-
-  siteNav.querySelectorAll('a[href]').forEach((link) => {
-    link.addEventListener('click', () => {
-      siteNav.classList.remove('is-open');
-      navToggle.classList.remove('is-open');
-      navToggle.setAttribute('aria-expanded', 'false');
-      navToggle.setAttribute('aria-label', 'Open menu');
-    });
-  });
-
-  window.addEventListener('resize', () => {
-    if (window.innerWidth > 860) {
-      siteNav.classList.remove('is-open');
-      navToggle.classList.remove('is-open');
-      navToggle.setAttribute('aria-expanded', 'false');
-      navToggle.setAttribute('aria-label', 'Open menu');
-    }
-  });
-}
+initNav();
