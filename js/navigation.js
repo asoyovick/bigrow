@@ -1,5 +1,5 @@
 /**
- * Navigation — mobile menu, dropdowns, accessibility
+ * Navigation: mobile menu, dropdowns, accessibility
  */
 (() => {
   const header = document.getElementById('site-header');

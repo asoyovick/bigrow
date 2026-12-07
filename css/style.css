@@ -1,5 +1,5 @@
 /* ========================================
-   BiGrow — Design Tokens & Base
+   BiGrow: Design Tokens & Base
    ======================================== */
 :root {
   /* Colors */
@@ -107,9 +107,7 @@ p {
 
 /* ---- Type helpers ---- */
 .eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
+  display: block;
   font-size: 0.75rem;
   font-weight: 500;
   line-height: 1.2;
@@ -119,13 +117,6 @@ p {
   margin-bottom: 28px;
 }
 
-.eyebrow-line {
-  display: inline-block;
-  width: 28px;
-  height: 1px;
-  background: var(--orange);
-  flex-shrink: 0;
-}
 
 .section-title {
   font-size: clamp(2rem, 4.2vw, 3.5rem);

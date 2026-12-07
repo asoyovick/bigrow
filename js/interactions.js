@@ -1,5 +1,5 @@
 /**
- * Interactions — contact form, smooth anchor scrolling
+ * Interactions: contact form, smooth anchor scrolling
  */
 (() => {
   // Smooth anchor scrolling with sticky-header offset
@@ -103,7 +103,7 @@
     const bodyLines = [
       'Name: ' + name,
       'Email: ' + email,
-      'Company: ' + (company || '—'),
+      'Company: ' + (company || 'Not provided'),
       '',
       'Message:',
       message
