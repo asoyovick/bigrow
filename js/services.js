@@ -18,7 +18,7 @@ const hero = new ScrollExpandMedia(heroEl, {
   bgFadePower: 2,
   mediaTintStart: 0.72,
   mediaTintEnd: 0.45,
-  titleHtml: '<span class="seh__ink">Five capabilities.</span> <span class="accent">One connected team.</span>',
+  titleHtml: '<span class="seh__ink">Five capabilities.</span> <span style="color:#ffffff">One connected team.</span>',
   date: 'Services',
   scrollToExpand: '',
 });
