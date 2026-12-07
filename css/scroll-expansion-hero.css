@@ -36,12 +36,6 @@
   object-position: center;
 }
 
-.seh__bg-tint {
-  position: absolute;
-  inset: 0;
-  background: rgba(255, 255, 255, 0.72);
-}
-
 .seh__stage {
   position: relative;
   z-index: 2;

@@ -16,8 +16,7 @@ export class ScrollExpandMedia {
       bgSizes: options.bgSizes || '',
       bgFetchPriority: options.bgFetchPriority || '',
       bgLoading: options.bgLoading || 'eager',
-      bgNoOverlay: options.bgNoOverlay === true,
-      bgFilter: typeof options.bgFilter === 'string' ? options.bgFilter : 'grayscale(100%)',
+      bgFilter: typeof options.bgFilter === 'string' ? options.bgFilter : 'none',
       bgFadePower: typeof options.bgFadePower === 'number' ? options.bgFadePower : 2,
       mediaTintStart: typeof options.mediaTintStart === 'number' ? options.mediaTintStart : 0.7,
       mediaTintEnd: typeof options.mediaTintEnd === 'number' ? options.mediaTintEnd : 0.4,
@@ -77,11 +76,6 @@ export class ScrollExpandMedia {
     if (this.opts.bgFetchPriority) this.bgImg.fetchPriority = this.opts.bgFetchPriority;
     if (this.opts.bgFilter) this.bgImg.style.filter = this.opts.bgFilter;
     this.bg.append(this.bgImg);
-    if (!this.opts.bgNoOverlay) {
-      const bgTint = document.createElement('div');
-      bgTint.className = 'seh__bg-tint';
-      this.bg.append(bgTint);
-    }
 
     // Stage
     this.stage = document.createElement('div');

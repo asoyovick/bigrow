@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1800&q=85" imagesrcset="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80 1200w, https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1800&q=85 1800w, https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=2400&q=90 2400w" imagesizes="100vw" fetchpriority="high">
   <link rel="stylesheet" href="css/scroll-expansion-hero.css">
 </head>
 <body>
@@ -35,7 +36,7 @@
               <li><a class="nav-dropdown-link" href="services.html#security">Cybersecurity &amp; Resilience</a></li>
             </ul>
           </li>
-          <li class="nav-item"><a class="nav-link" href="#us">Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="us.html">Us</a></li>
           <li class="nav-item"><a class="nav-link" href="#together">Together</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
@@ -44,14 +45,29 @@
   </header>
 
   <main>
-    <h1 class="sr-only">Grow with us.</h1>
     <!-- Scroll Expansion Hero -->
     <div class="seh" id="hero">
-      <div class="seh__content" data-hero-content>
-        <p class="eyebrow"><span>The BiGrow perspective</span></p>
-        <h2 class="content-title">Growth works best when strategy, systems, and security move <span class="accent">together.</span></h2>
-        <p class="content-lead">BiGrow bridges commercial strategy and technical execution so organizations can scale on reliable systems, trustworthy data, and practical automation. We start with clear priorities, strengthen core systems and security foundations, and apply AI where it creates measurable operational value.</p>
-      </div>
+      <section class="seh__section">
+        <div class="seh__bg" aria-hidden="true">
+          <img alt="" src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=2400&q=90" srcset="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80 1200w, https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1800&q=85 1800w, https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=2400&q=90 2400w" sizes="100vw" loading="eager" fetchpriority="high">
+        </div>
+        <div class="seh__stage">
+          <div class="seh__media">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1280&q=80" alt="Team collaborating in a modern workspace">
+            <div class="seh__media-tint"></div>
+            <div class="seh__text">
+              <p class="seh__date">Digital growth, IT, BI, AI and security</p>
+              <h1 class="seh__title">Grow <span class="accent">with us.</span></h1>
+              <p class="seh__hint">Scroll to expand</p>
+            </div>
+          </div>
+        </div>
+        <div class="seh__content" data-hero-content>
+          <p class="eyebrow"><span>The BiGrow perspective</span></p>
+          <h2 class="content-title">Growth works best when strategy, systems, and security move <span class="accent">together.</span></h2>
+          <p class="content-lead">BiGrow bridges commercial strategy and technical execution so organizations can scale on reliable systems, trustworthy data, and practical automation. We start with clear priorities, strengthen core systems and security foundations, and apply AI where it creates measurable operational value.</p>
+        </div>
+      </section>
     </div>
 
     <!-- Services / Capabilities -->
@@ -106,6 +122,7 @@
         </div>
         <div>
           <p class="content-lead">BiGrow is built around mutual growth. We bring commercial thinking and technical depth into the same room, so the work connects from strategy all the way to execution. No bloated overhead. No technology for its own sake.</p>
+          <p class="services-more"><a class="services-more-link" href="us.html">Learn more about us</a></p>
         </div>
       </div>
     </section>
