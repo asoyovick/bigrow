@@ -16,7 +16,7 @@ const hero = new ScrollExpandMedia(heroEl, {
   bgFilter: 'none',
   bgFadePower: 2,
   title: 'Grow with us.',
-  titleHtml: 'Grow <span class="accent">with us.</span>',
+  titleHtml: '<span style="color:#ffffff">Grow with us.</span>',
   date: 'Digital growth, IT, BI, AI and security',
   scrollToExpand: 'Scroll to expand',
 });
