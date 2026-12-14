@@ -23,7 +23,7 @@ export class ScrollExpandMedia {
       title: options.title || '',
       titleHtml: options.titleHtml || '',
       date: options.date || '',
-      scrollToExpand: options.scrollToExpand || 'Scroll to expand',
+      scrollToExpand: typeof options.scrollToExpand === 'string' ? options.scrollToExpand : '',
     };
 
     // State

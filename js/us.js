@@ -18,7 +18,7 @@ const hero = new ScrollExpandMedia(heroEl, {
   title: 'Built for mutual growth.',
   titleHtml: '<span style="color:#ffffff">Built for mutual growth.</span>',
   date: 'Us',
-  scrollToExpand: 'Scroll to expand',
+  scrollToExpand: '',
 });
 
 function scrollToHashTarget() {
