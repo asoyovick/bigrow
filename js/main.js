@@ -18,7 +18,7 @@ const hero = new ScrollExpandMedia(heroEl, {
   title: 'Grow with us.',
   titleHtml: '<span style="color:#ffffff">Grow with us.</span>',
   date: 'Digital growth, IT, BI, AI and security',
-  scrollToExpand: 'Scroll to expand',
+  scrollToExpand: '',
 });
 
 function scrollToHash(hash, behavior) {
@@ -68,5 +68,22 @@ const bgImg = heroEl.querySelector('.seh__bg img');
 const mediaImg = heroEl.querySelector('.seh__media img');
 if (bgImg) wireFallback(bgImg, 'images/bg-fallback.jpg');
 if (mediaImg) wireFallback(mediaImg, 'images/media-fallback.jpg');
+
+// Services cards reveal
+const svcCards = Array.from(document.querySelectorAll('.svc-card'));
+if (svcCards.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  svcCards.forEach((card) => card.classList.add('is-reveal'));
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      const card = entry.target;
+      const index = svcCards.indexOf(card);
+      card.style.transitionDelay = `${index * 60}ms`;
+      card.classList.add('is-visible');
+      observer.unobserve(card);
+    });
+  }, { threshold: 0.15 });
+  svcCards.forEach((card) => observer.observe(card));
+}
 
 initNav();
